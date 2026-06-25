@@ -1,0 +1,23 @@
+{
+    "name": "创新实验 Flutter 入门",
+    "short_name": "Flutter Hello",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#6B21A8",
+    "theme_color": "#6B21A8",
+    "description": "Innovation Experiment Week 14 Flutter Hello World",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
